@@ -1,0 +1,6 @@
+@Azure_Practice_HostAddress = http://localhost:5141
+
+GET {{Azure_Practice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
